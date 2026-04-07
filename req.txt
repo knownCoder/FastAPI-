@@ -1,0 +1,5 @@
+uvicorn
+fastApi
+postgres
+psycopg2
+sqlalchemy
